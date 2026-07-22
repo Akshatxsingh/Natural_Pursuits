@@ -3,7 +3,7 @@ require('dotenv').config();
 var app = express();
 var bodyParser = require("body-parser");
 var mongoose = require("mongoose");
-var Campground = require("./models/campgrounxqd");
+const Campground = require('./models/campground');
 var Comment = require("./models/comment");
 var passport = require("passport");
 var LocalStratagy = require("passport-local");
